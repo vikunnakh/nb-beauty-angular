@@ -1,0 +1,73 @@
+
+<nav class="navbar navbar-expand-lg navbar-custom sticky-top">
+  <div class="container">
+
+    <!-- LOGO -->
+    <a class="navbar-brand" routerLink="/">
+        <img src="icons/logo.svg" class="logo-img" alt="NB Beauty">
+    </a>
+
+    <!-- Mobile toggler -->
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNavDropdown"
+      aria-controls="navbarNavDropdown"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menu -->
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav mx-auto nav-main">
+
+        <li class="nav-item">
+          <a class="nav-link active" routerLink="/">მთავარი</a>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a
+            class="nav-link dropdown-toggle"
+            href="#"
+            role="button"
+            data-bs-toggle="dropdown"
+          >
+            მომსახურებები
+          </a>
+          <ul class="dropdown-menu dropdown-custom">
+            <li><a class="dropdown-item" routerLink="/services/hair">თმის პროცედურები</a></li>
+            <li><a class="dropdown-item" routerLink="/services/nail">მანიკური და პედიკური</a></li>
+            <li><a class="dropdown-item" routerLink="/services/eyebrown">წარბების კორექცია</a></li>
+            <li><a class="dropdown-item" routerLink="/services/epilation">ბიო ეპილაცია</a></li>
+            <li><a class="dropdown-item" routerLink="/services/makeup">მაკიაჟი</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/about">ჩვენ შესახებ</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/blog">ბლოგი</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/contact">კონტაქტი</a>
+        </li>
+      </ul>
+    </div>
+    <div class="auth-buttons">
+  <a *ngIf="!authService.isLoggedIn()" routerLink="/login" class="btn-login">
+    ავტორიზაცია
+  </a>
+  <a *ngIf="authService.isLoggedIn()" (click)="logout()" class="btn-login">
+    გასვლა
+  </a>  
+  <a routerLink="/registration" class="btn-register">რეგისტრაცია</a>
+  
+  </div>
+  </div>
+</nav>

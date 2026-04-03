@@ -1,0 +1,37 @@
+<div class="auth-container">
+  <div class="auth-card">
+    <div class="auth-header text-center mb-4">
+       <h2 class="auth-title">რეგისტრაცია</h2>
+    </div>
+
+    <form [formGroup]="form" (ngSubmit)="onSubmit()" class="auth-form">
+      <div class="input-group-custom">
+        <input type="text" formControlName="firstName" placeholder="სახელი" class="form-control-custom" />
+      </div>
+
+      <div class="input-group-custom">
+        <input type="text" formControlName="lastName" placeholder="გვარი" class="form-control-custom" />
+      </div>
+
+      <div class="input-group-custom">
+        <input type="email" formControlName="email" placeholder="ელ-ფოსტა" class="form-control-custom" />
+      </div>
+
+      <div class="input-group-custom">
+        <input type="tel" formControlName="phone" placeholder="ტელეფონი" class="form-control-custom" />
+      </div>
+
+      <div class="input-group-custom">
+        <input type="password" formControlName="password" placeholder="პაროლი" class="form-control-custom" />
+      </div>
+
+      <button type="submit" [disabled]="form.invalid" class="btn-auth-submit">
+        რეგისტრაცია
+      </button>
+    </form>
+    
+    <div class="auth-footer text-center mt-3">
+      <span>უკვე გაქვთ ანგარიში? <a routerLink="/login">ავტორიზაცია</a></span>
+    </div>
+  </div>
+</div>

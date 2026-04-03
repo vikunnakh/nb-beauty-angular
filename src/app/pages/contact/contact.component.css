@@ -1,0 +1,151 @@
+.contact-section {
+  margin: 80px 0;
+}
+
+.contact-box {
+  border: 1px solid #cecccc;
+  padding: 40px 50px;
+  height: 100%;
+}
+
+.contact-box h2 {
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.contact-box p {
+  font-size: 16px;
+  line-height: 150%;
+  max-width: 420px;
+}
+
+.contact-details {
+  margin: 40px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.detail-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 18px;
+  color: #4a4a4a;
+}
+
+.icon-wrap {
+  width: 50px;
+  height: 50px;
+  border: 1px solid #c9a14a;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.social-icons {
+  display: flex;
+  gap: 24px;
+}
+
+.social-icons a  {
+  width: 50px;
+  height: 50px;
+  border: 1px solid #c9a14a;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.social-icon {
+    width: 20px;
+    height: 20px;
+}
+.contact-btn {
+    margin-left: 0 !important;
+    margin-top: 30px;
+}
+.email-link {
+  text-decoration: none;
+  color: #4a4a4a;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.email-link:hover {
+  color: #c9a14a;
+}
+
+.btn-booking {
+  background: linear-gradient(135deg, #c9a14a, #e6c87a);
+  color: #fff;
+  padding: 14px 36px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 40px;
+  border: none;
+  box-shadow: 0 12px 30px rgba(201, 161, 74, 0.35);
+  transition: all 0.3s ease;
+}
+
+.btn-booking:hover {
+  background: linear-gradient(135deg, #b8923f, #d9b861);
+  transform: translateY(-2px);
+  box-shadow: 0 18px 40px rgba(201, 161, 74, 0.45);
+  color: #fff;
+}
+
+.btn-booking:active {
+  transform: translateY(0);
+  box-shadow: 0 10px 25px rgba(201, 161, 74, 0.3);
+}
+
+/* MAP */
+
+.map-title {
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.map-box {
+  width: 100%;
+  height: 590px;
+  border: 1px solid #cecccc;
+  overflow: hidden;
+}
+
+.map-box iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* ===== MOBILE CONTACT FIX ===== */
+
+@media (max-width: 576px) {
+  .contact-box p {
+    max-width: 100%;
+  }
+  .contact-box {
+    padding: 24px 20px;
+  }
+  .detail-row {
+    align-items: flex-start;
+  }
+
+  .detail-row span,
+  .detail-row a {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+  .social-icons {
+    justify-content: center;
+  }
+  .contact-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,76 @@
+/* მთლიანი კონტეინერი ცენტრისთვის */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  padding: 20px;
+}
+
+/* თეთრი ბარათი ჩრდილით */
+.auth-card {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 450px;
+}
+
+.auth-title {
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 30px;
+}
+
+/* ინფუთების სტილი */
+.input-group-custom {
+  margin-bottom: 20px;
+}
+
+.form-control-custom {
+  width: 100%;
+  padding: 14px 20px;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  background-color: #fdfaf5; /* ნაზი ფონი */
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+.form-control-custom:focus {
+  border-color: #c9a14a;
+  background-color: #fff;
+  box-shadow: 0 0 8px rgba(201, 161, 74, 0.15);
+}
+
+/* ღილაკის სტილი */
+.btn-auth-submit {
+  width: 100%;
+  padding: 15px;
+  background: #1a1a1a; /* შავი ფერი, როგორც შენს საიტზეა */
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+
+.btn-auth-submit:hover:not(:disabled) {
+  background: #c9a14a; /* ჰოვერზე ოქროსფერი */
+  transform: translateY(-2px);
+}
+
+.btn-auth-submit:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.auth-footer a {
+  color: #c9a14a;
+  text-decoration: none;
+  font-weight: 600;
+}

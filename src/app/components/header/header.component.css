@@ -1,0 +1,127 @@
+.navbar-custom {
+  background-color: rgba(250, 247, 242, 0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  padding: 12px 0;
+}
+
+.navbar {
+  align-items: center;
+}
+
+.navbar-brand {
+  align-self: flex-start;
+}
+
+.logo-img {
+  width: 200px;
+}
+
+
+.nav-main {
+  gap: 24px;
+}
+
+.navbar-collapse {
+  align-self: stretch;
+}
+
+.navbar .nav-link {
+  position: relative;
+  font-size: 16px;
+  font-weight: 500;
+  color: #1c1c1c;
+  padding: 6px 0;
+  transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+  color: #c9a14a;
+}
+
+.navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background-color: #c9a14a;
+  transition: width 0.3s ease;
+}
+
+.navbar .nav-link:hover::after,
+.navbar .nav-link.active::after {
+  width: 100%;
+}
+
+.nav-item.dropdown > .nav-link::after {
+  display: none;
+}
+
+.navbar .dropdown-toggle::after {
+  border: none;
+  content: "›";
+  font-size: 18px;
+  margin-left: 6px;
+  transition: transform 0.3s ease;
+}
+
+.nav-item.dropdown.show > .dropdown-toggle::after {
+  transform: rotate(90deg);
+}
+
+/* auth button */
+/* კონტეინერი ღილაკებისთვის */
+.auth-buttons {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* დაშორება ღილაკებს შორის */
+  margin-left: 20px;
+}
+
+/* ავტორიზაციის ღილაკი (მხოლოდ ტექსტი) */
+.btn-login {
+  text-decoration: none;
+  color: #1a1a1a;
+  font-weight: 600;
+  font-size: 15px;
+  transition: color 0.3s ease;
+}
+
+.btn-login:hover {
+  color: #c9a14a; /* ოქროსფერი ჰოვერზე */
+}
+
+/* რეგისტრაციის ღილაკი (შავი ფონი) */
+.btn-register {
+  text-decoration: none;
+  background-color: #1a1a1a;
+  color: #ffffff !important;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 10px 24px;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.btn-register:hover {
+  background-color: #c9a14a; 
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(201, 161, 74, 0.25);
+}
+
+@media (max-width: 991px) {
+  .auth-buttons {
+    margin: 15px 0 0 0;
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  .btn-register, .btn-login {
+    width: 100%;
+    text-align: center;
+    padding: 12px;
+  }
+}
